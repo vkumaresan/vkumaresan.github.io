@@ -19,7 +19,7 @@ jobs:
         run: |
           for f in _posts/*.md; do
             name=$(basename "$f" .md)
-            date=$(echo "$name" | cut -d- -f1-3)
+            date=$(date -d "$(echo "$name" | cut -d- -f1-3)" +%Y-%m-%d)
             ls -d _site/${date}-*/ > /dev/null || { echo "Missing page for $f"; exit 1; }
           done
           test -f _site/aboutme/index.html
