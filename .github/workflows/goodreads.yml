@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - name: Fetch shelves
         run: python scripts/fetch_goodreads.py
+        env:
+          GOODREADS_KEY: ${{ secrets.GOODREADS_KEY }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"

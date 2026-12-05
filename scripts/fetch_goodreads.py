@@ -4,6 +4,7 @@ Run by .github/workflows/goodreads.yml. Standard library only.
 """
 import html
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -18,7 +19,11 @@ OUT = Path(__file__).resolve().parent.parent / "_data" / "goodreads.json"
 
 
 def fetch(shelf):
+    # Goodreads' RSS links carry a per-account key; it lives in the GOODREADS_KEY secret.
+    key = os.environ.get("GOODREADS_KEY", "").strip()
     url = f"https://www.goodreads.com/review/list_rss/{USER_ID}?shelf={shelf}"
+    if key:
+        url += f"&key={key}"
     req = urllib.request.Request(url, headers={"User-Agent": "viggykumaresan.com reading sync"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
