@@ -1,0 +1,25 @@
+# "when" is free text. Years marked "Duke" are unknown; fill them in.
+- title: An Examination of COMPAS and Bias in Criminal Risk-Assessment
+  note: How a widely used risk-assessment tool scores defendants, and what fairness metrics can and can't tell you.
+  when: Duke
+  url: /ethics_white_paper.pdf
+
+- title: Algorithmic Fairness Tools Review
+  note: A review of fairness toolkits for the Moore Foundation, on behalf of Duke Forge.
+  when: Duke
+  url: https://github.com/dukeforge/algorithmic-fairness
+
+- title: Expressions of Depression Across Social Media
+  note: Text analysis of depression-related content across platforms.
+  when: Duke
+  url: https://github.com/vkumaresan/Text-Analysis-Final-Project/blob/master/Text%20Analysis%20Final_%20Expression%20of%20Depression.pdf
+
+- title: Predictive Maintenance of F-15s
+  note: Duke Mission Driven Startups and Data+.
+  when: Duke
+  url: https://www.limitlessdata.io/
+
+- title: Predicting Rugby Player Fatigue from Survey Data
+  note: Best Use of Outside Data, Duke DataFest 2019.
+  when: "2019"
+  url: https://github.com/vkumaresan/Duke_Datafest_2019/blob/master/Least%20Squares%20-%20Presentation.pdf

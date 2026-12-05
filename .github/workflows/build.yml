@@ -1,0 +1,28 @@
+name: Build check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build site
+        run: bundle exec jekyll build --strict_front_matter
+      - name: Check old post URLs still exist
+        run: |
+          for f in _posts/*.md; do
+            name=$(basename "$f" .md)
+            date=$(echo "$name" | cut -d- -f1-3)
+            ls -d _site/${date}-*/ > /dev/null || { echo "Missing page for $f"; exit 1; }
+          done
+          test -f _site/aboutme/index.html
+          test -f _site/projects/index.html
+          test -f _site/writing/index.html
+          test -f _site/projects/kit/index.html

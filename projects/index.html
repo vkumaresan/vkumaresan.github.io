@@ -1,0 +1,28 @@
+---
+layout: default
+title: Projects
+---
+<section class="intro intro-page">
+  <h1>Projects</h1>
+  <p class="lede">Things I've built or am building, mostly to learn something. Longer projects come with a series of build logs.</p>
+</section>
+
+<section class="section">
+  {%- assign projects = site.projects | sort: "order" -%}
+  <div class="cards">
+    {%- for p in projects %}{% include project-card.html project=p %}{% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Earlier work</h2></div>
+  <p class="meta">From grad school at Duke, before LLMs were the thing.</p>
+  <div class="panel">
+    {%- for w in site.data.earlier_work %}
+    <a class="post-row" href="{{ w.url }}">
+      <span class="post-date">{{ w.when }}</span>
+      <span class="post-title">{{ w.title }}<span class="row-note">{{ w.note }}</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
