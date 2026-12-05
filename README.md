@@ -24,6 +24,12 @@ Each project is a file in `_projects/` with `title`, `status` ("In progress" or 
 
 "Earlier work" on the Projects page comes from `_data/earlier_work.yml`.
 
+## Reading
+
+Books come from the public Goodreads shelves (currently-reading and read) via `scripts/fetch_goodreads.py`, which the "Sync Goodreads" action runs every Monday and commits to `_data/goodreads.json`. Run it any time from the Actions tab. To link a book to a post about it, add `book_id: <Goodreads book id>` to the post's front matter.
+
+Articles and papers are hand-kept in `_data/articles.yml`.
+
 ## Run locally
 
 ```sh

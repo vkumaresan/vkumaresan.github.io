@@ -1,0 +1,32 @@
+name: Sync Goodreads
+
+on:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays, early morning Pacific
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/fetch_goodreads.py
+      - .github/workflows/goodreads.yml
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch shelves
+        run: python scripts/fetch_goodreads.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/goodreads.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update reading list from Goodreads"
+          git push
