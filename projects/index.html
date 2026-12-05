@@ -16,11 +16,9 @@ title: Projects
 
 <section class="section">
   <div class="section-head"><h2>Earlier work</h2></div>
-  <p class="meta">From grad school at Duke, before LLMs were the thing.</p>
   <div class="panel">
     {%- for w in site.data.earlier_work %}
     <a class="post-row" href="{{ w.url }}">
-      <span class="post-date">{{ w.when }}</span>
       <span class="post-title">{{ w.title }}<span class="row-note">{{ w.note }}</span></span>
     </a>
     {%- endfor %}

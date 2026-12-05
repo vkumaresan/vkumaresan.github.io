@@ -9,9 +9,6 @@ permalink: /:year-:month-:day-:title/
 timezone: America/Los_Angeles
 markdown: kramdown
 
-# Shown under the intro on the homepage. Edit freely.
-now: DPO on synthetic data, and reading the RLHF book
-
 links:
   github: https://github.com/vkumaresan
   linkedin: https://www.linkedin.com/in/viggy-kumaresan/

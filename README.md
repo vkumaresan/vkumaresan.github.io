@@ -22,7 +22,7 @@ Unfinished posts go in `_drafts/` (preview with `bundle exec jekyll serve --draf
 
 Each project is a file in `_projects/` with `title`, `status` ("In progress" or a year), `summary`, `stack`, and optionally `repo`, `series`, `featured: true` (shows on the homepage) and `order`.
 
-"Earlier work" on the Projects page comes from `_data/earlier_work.yml`. The "Now" line on the homepage is `now:` in `_config.yml`.
+"Earlier work" on the Projects page comes from `_data/earlier_work.yml`.
 
 ## Run locally
 
