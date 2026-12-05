@@ -26,5 +26,3 @@ jobs:
           test -f _site/projects/index.html
           test -f _site/writing/index.html
           test -f _site/projects/kit/index.html
-      - name: Print preview bundle (temporary)
-        run: tar czf - --exclude=./img -C _site . | base64 -w0 | sed 's/^/PREVIEW_B64:/' ; echo
