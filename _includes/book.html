@@ -1,0 +1,11 @@
+{%- assign b = include.book -%}
+{%- assign note = site.posts | where: "book_id", b.id | first -%}
+<div class="book">
+  {%- if b.cover != "" %}<img class="book-cover" src="{{ b.cover }}" alt="" loading="lazy">{% else %}<span class="book-cover book-cover-blank" aria-hidden="true"></span>{% endif %}
+  <div class="book-text">
+    <a class="book-title" href="{{ b.url }}">{{ b.short_title }}</a>
+    <span class="book-author">{{ b.author }}</span>
+    {%- if b.read_at %}<span class="meta">Finished {{ b.read_at | date: "%b %Y" }}</span>{% endif %}
+    {%- if note %}<a class="book-note" href="{{ note.url | relative_url }}">My notes →</a>{% endif %}
+  </div>
+</div>

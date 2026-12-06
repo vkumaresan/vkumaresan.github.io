@@ -1,17 +1,32 @@
 ---
-layout: home
-title: Viggy Kumaresan
-subtitle:
-use-site-title: true
-theme: jekyll-theme-minimal
-bigimg:
-  - "/img/header_imgs/56491g1.jpg" : ""
-  - "/img/header_imgs/D2S163W_d.jpeg" : ""
-  - "/img/header_imgs/nLMQTEq_d.jpeg" : ""
-  - "/img/header_imgs/5qhHQ1Q_d.jpg" : ""
-  - "/img/header_imgs/28275a.jpg" : ""
-  - "/img/header_imgs/39083g1.jpg" : ""
-  - "/img/header_imgs/776Village-of-Plums-by-Toshi-Yoshida.jpg" : ""
+layout: default
+redirect_from:
+  - /aboutme/
+  - /video_gallery/
+  - /tags/
 ---
+<section class="intro">
+  <h1>I like building things with AI and writing about what I learn.</h1>
+  <p class="lede">I'm building AI at Sonar, a youth mental health company. This is where I keep everything else: side projects, experiments, and writing about AI, building, and whatever else I'm thinking about.</p>
+</section>
 
+<section class="section">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects →</a>
+  </div>
+  {%- assign featured = site.projects | where: "featured", true | sort: "order" -%}
+  <div class="cards">
+    {%- for p in featured limit: 3 %}{% include project-card.html project=p %}{% endfor %}
+  </div>
+</section>
 
+<section class="section">
+  <div class="section-head">
+    <h2>Writing</h2>
+    <a href="{{ '/writing/' | relative_url }}">All writing →</a>
+  </div>
+  <div class="panel">
+    {%- for p in site.posts limit: 3 %}{% include post-row.html post=p %}{% endfor %}
+  </div>
+</section>

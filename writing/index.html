@@ -1,0 +1,32 @@
+---
+layout: default
+title: Writing
+---
+<section class="intro intro-page">
+  <h1>Writing</h1>
+  <p class="lede">Essays, notes, and build logs. Mostly AI, sometimes not.</p>
+</section>
+
+{%- assign recent = "" | split: "" -%}
+{%- assign archive = "" | split: "" -%}
+{%- for p in site.posts -%}
+  {%- assign y = p.date | date: "%Y" | plus: 0 -%}
+  {%- if y < 2021 -%}{%- assign archive = archive | push: p -%}{%- else -%}{%- assign recent = recent | push: p -%}{%- endif -%}
+{%- endfor -%}
+
+{%- if recent.size > 0 %}
+<section class="section">
+  <div class="panel">
+    {%- for p in recent %}{% include post-row.html post=p %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if archive.size > 0 %}
+<section class="section">
+  <div class="section-head"><h2>Archive · 2017–2020</h2></div>
+  <div class="panel">
+    {%- for p in archive %}{% include post-row.html post=p %}{% endfor %}
+  </div>
+</section>
+{%- endif %}

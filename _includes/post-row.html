@@ -1,0 +1,10 @@
+{%- assign p = include.post -%}
+<a class="post-row" href="{{ p.url | relative_url }}">
+  <span class="post-date">{{ p.date | date: "%b %-d, %Y" }}</span>
+  <span class="post-title">{{ p.title }}</span>
+  {%- if p.type -%}
+    <span class="meta">{{ p.type }}{% if p.series %} · Part {{ p.part }}{% endif %}</span>
+  {%- elsif p.tags.size > 0 -%}
+    <span class="meta">{{ p.tags | first }}</span>
+  {%- endif -%}
+</a>

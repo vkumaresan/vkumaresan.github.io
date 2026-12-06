@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="meta">
+      <span class="badge{% if page.status == 'In progress' %} badge-live{% endif %}">{{ page.status }}</span>
+      {%- if page.stack %} {{ page.stack | join: " · " }}{% endif %}
+    </p>
+    <h1>{{ page.title }}</h1>
+    <p class="subtitle">{{ page.summary }}</p>
+    {%- if page.repo %}<p class="meta"><a href="{{ page.repo }}">Code on GitHub →</a></p>{% endif %}
+  </header>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {%- if page.series %}
+  {%- assign parts = site.posts | where: "series", page.series | sort: "part" -%}
+  <section class="section">
+    <div class="section-head"><h2>The series</h2></div>
+    {%- if parts.size > 0 %}
+    <div class="panel">
+      {%- for p in parts %}{% include post-row.html post=p %}{% endfor %}
+    </div>
+    {%- else %}
+    <p class="meta">Part 1 is in the works.</p>
+    {%- endif %}
+  </section>
+  {%- endif %}
+
+  <p class="back"><a href="{{ '/projects/' | relative_url }}">← All projects</a></p>
+</article>
