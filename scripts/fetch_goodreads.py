@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -64,7 +65,14 @@ def parse(xml_bytes):
 def main():
     data = {}
     for key, shelf in SHELVES.items():
-        books = parse(fetch(shelf))
+        try:
+            raw = fetch(shelf)
+        except urllib.error.HTTPError as e:
+            if not os.environ.get("GOODREADS_KEY"):
+                print(f"Goodreads returned {e.code} for '{shelf}' and no GOODREADS_KEY is set; leaving the reading list as is.")
+                return
+            raise
+        books = parse(raw)
         books.sort(key=lambda b: b["read_at"] or b["added_at"] or "", reverse=True)
         data[key] = books[:RECENT_READ] if key == "read" else books
     if not data["current"] and not data["read"]:
