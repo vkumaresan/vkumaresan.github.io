@@ -32,7 +32,8 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 
 /* Header + footer */
 .site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
-.site-name { font-size: 22px; }
+.site-name { font-size: 22px; display: inline-flex; align-items: center; gap: 12px; }
+.site-mark { width: 40px; height: 40px; display: block; flex: none; }
 .site-nav { display: flex; gap: 8px; flex-wrap: wrap; font-size: 17px; }
 .site-nav a { padding: 10px 16px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); }
 .site-nav a[aria-current="page"] { border-color: var(--accent-ink); color: var(--accent-ink); }
