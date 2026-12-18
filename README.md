@@ -34,7 +34,7 @@ python scripts/import_goodreads_csv.py ~/Downloads/goodreads_library_export.csv
 
 That rewrites `_data/goodreads.json` with your currently-reading shelf and last 12 finished books (no ratings or reviews). Covers come from Open Library by ISBN. To link a book to a post about it, add `book_id: <Goodreads book id>` to the post's front matter.
 
-Articles and papers are hand-kept in `_data/articles.yml`.
+Papers and posts come from Zotero: anything tagged `site` shows up, synced daily by the "Sync Zotero reading" action into `_data/articles.json` (run it any time from the Actions tab). Setup: a read-only Zotero API key as the repository secret `ZOTERO_API_KEY`, and your numeric Zotero user ID as the repository variable `ZOTERO_USER_ID` (optionally `ZOTERO_TAG` to use a different tag). For a one-line take, add a line starting `take:` to the item's Extra field.
 
 ## Run locally
 
