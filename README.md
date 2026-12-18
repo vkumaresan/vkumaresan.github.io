@@ -20,7 +20,7 @@ Unfinished posts go in `_drafts/` (preview with `bundle exec jekyll serve --draf
 
 ## Projects
 
-Each project is a file in `_projects/` with `title`, `status` ("In progress" or a year), `summary`, `stack`, and optionally `repo`, `series`, `featured: true` (shows on the homepage) and `order`.
+Each project is a file in `_projects/` with `title`, `status` (only "In progress" is shown), `summary`, and optionally `repo`, `series`, `writeups` (titles of posts about the project), `featured: true` (shows on the homepage) and `order`.
 
 "Earlier work" on the Projects page comes from `_data/earlier_work.yml`.
 
@@ -42,3 +42,7 @@ Articles and papers are hand-kept in `_data/articles.yml`.
 bundle install
 bundle exec jekyll serve
 ```
+
+## Header prints
+
+One print from `_data/prints.yml` is shown at random under the nav on each page load. Put the image in `assets/img/prints/` (public-domain scans only, about 1,600 px wide) and add an entry with its credit.

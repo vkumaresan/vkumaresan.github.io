@@ -1,14 +1,15 @@
 :root {
-  --bg: #F5F5F2;
-  --surface: #FFFFFF;
-  --ink: #1A1A1A;
-  --body: #404040;
-  --muted: #595959;
-  --line: #E2E2DC;
-  --line-soft: #ECECE7;
-  --accent: #1F5C4A;
-  --accent-tint: #E4EFEA;
-  --accent-ink: #1A4D3E;
+  /* Woodblock palette, taken from the header prints */
+  --bg: #F2ECDF;          /* washi paper */
+  --surface: #FAF7F0;
+  --ink: #1C2536;         /* sumi with a little indigo */
+  --body: #3C4456;
+  --muted: #5C6270;
+  --line: #DED3BE;
+  --line-soft: #E9E1D0;
+  --accent: #A33A26;      /* vermilion seal */
+  --accent-tint: #DCE5EF; /* pale Prussian blue */
+  --accent-ink: #1C3A62;
   --serif: Newsreader, Georgia, "Times New Roman", serif;
 }
 
@@ -30,13 +31,22 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 .wrap { max-width: 960px; margin: 0 auto; padding: 40px 24px 72px; }
 
 /* Header + footer */
-.site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 72px; }
+.site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
 .site-name { font-size: 22px; }
 .site-nav { display: flex; gap: 8px; flex-wrap: wrap; font-size: 17px; }
 .site-nav a { padding: 10px 16px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); }
-.site-nav a[aria-current="page"] { border-color: var(--accent); color: var(--accent); }
-.site-footer { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 72px; font-size: 16px; color: var(--muted); }
+.site-nav a[aria-current="page"] { border-color: var(--accent-ink); color: var(--accent-ink); }
+.site-footer { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 16px; color: var(--muted); }
 .site-footer a { color: var(--muted); }
+
+/* Header print */
+.print-band { margin: 0 0 48px; }
+.print-frame { position: relative; overflow: hidden; border-radius: 4px; background: var(--line); height: 200px;
+  box-shadow: 0 0 0 1px rgba(28,37,54,0.18), 0 10px 24px -14px rgba(28,37,54,0.45); }
+.print-band.tall .print-frame { height: clamp(220px, 34vw, 360px); }
+.print-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.print-credit { margin-top: 10px; font-size: 14px; font-style: italic; color: var(--muted); text-align: right; }
+.print-credit em { font-style: normal; }
 
 /* Intro */
 .intro { display: flex; flex-direction: column; gap: 20px; max-width: 720px; }
@@ -52,14 +62,16 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 /* Sections */
 .section { margin-top: 72px; display: flex; flex-direction: column; gap: 20px; }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-.section-head h2 { font-size: 28px; }
+.section-head h2 { font-size: 28px; display: flex; align-items: center; gap: 12px; }
+.section-head h2::before { content: ""; width: 10px; height: 10px; background: var(--accent); border-radius: 1px; flex: none; }
 .section-head a { font-size: 16px; color: var(--muted); }
 .section > .meta { margin: -8px 0 0; }
 
 /* Project cards */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
 .card { display: flex; flex-direction: column; gap: 12px; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
-.card:hover { border-color: var(--accent); color: var(--ink); }
+.card:hover { border-color: var(--accent-ink); color: var(--ink); }
+.card:hover .card-title, .post-row:hover .post-title { color: var(--accent); }
 .card-title { font-size: 22px; font-weight: 500; line-height: 1.25; }
 .card-body { font-size: 17px; line-height: 1.5; color: var(--body); }
 .badge { align-self: flex-start; font-size: 14px; padding: 3px 10px; border-radius: 6px; background: var(--line-soft); color: var(--body); font-style: normal; }
@@ -114,7 +126,9 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 @media (max-width: 640px) {
   body { font-size: 18px; }
   .wrap { padding-top: 24px; }
-  .site-header { margin-bottom: 48px; }
+  .site-header { margin-bottom: 20px; }
+  .print-band { margin-bottom: 36px; }
+  .print-credit { text-align: left; }
   .intro h1 { font-size: 34px; }
   .post-header h1 { font-size: 32px; }
   .section { margin-top: 56px; }

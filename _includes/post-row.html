@@ -4,7 +4,5 @@
   <span class="post-title">{{ p.title }}</span>
   {%- if p.type -%}
     <span class="meta">{{ p.type }}{% if p.series %} · Part {{ p.part }}{% endif %}</span>
-  {%- elsif p.tags.size > 0 -%}
-    <span class="meta">{{ p.tags | first }}</span>
   {%- endif -%}
 </a>
