@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ '/favicon-16.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
@@ -17,7 +18,7 @@
 <body>
   <div class="wrap">
     <header class="site-header">
-      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <a class="site-name" href="{{ '/' | relative_url }}"><img class="site-mark" src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="40" height="40"><span>{{ site.title }}</span></a>
       <nav class="site-nav" aria-label="Main">
         <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Projects</a>
         <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' or page.collection == 'posts' %} aria-current="page"{% endif %}>Writing</a>
