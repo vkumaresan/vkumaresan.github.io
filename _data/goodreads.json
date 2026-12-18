@@ -1,4 +1,136 @@
 {
-  "current": [],
-  "read": []
+  "current": [
+    {
+      "id": "117833",
+      "title": "The Master and Margarita",
+      "short_title": "The Master and Margarita",
+      "author": "Mikhail Bulgakov",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780679760801-M.jpg",
+      "url": "https://www.goodreads.com/book/show/117833",
+      "read_at": null,
+      "added_at": "2025-12-31"
+    }
+  ],
+  "read": [
+    {
+      "id": "203578847",
+      "title": "Wind and Truth (The Stormlight Archive, #5)",
+      "short_title": "Wind and Truth",
+      "author": "Brandon Sanderson",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781250319180-M.jpg",
+      "url": "https://www.goodreads.com/book/show/203578847",
+      "read_at": "2026-12-05",
+      "added_at": "2026-07-08"
+    },
+    {
+      "id": "76401",
+      "title": "Bury My Heart at Wounded Knee: An Indian History of the American West",
+      "short_title": "Bury My Heart at Wounded Knee",
+      "author": "Dee Brown",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780805066692-M.jpg",
+      "url": "https://www.goodreads.com/book/show/76401",
+      "read_at": "2026-10-26",
+      "added_at": "2026-03-06"
+    },
+    {
+      "id": "4406",
+      "title": "East of Eden",
+      "short_title": "East of Eden",
+      "author": "John Steinbeck",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780142000656-M.jpg",
+      "url": "https://www.goodreads.com/book/show/4406",
+      "read_at": "2026-10-05",
+      "added_at": "2025-07-31"
+    },
+    {
+      "id": "222717408",
+      "title": "Shattered Lands: Five Partitions and the Making of Modern Asia",
+      "short_title": "Shattered Lands",
+      "author": "Sam Dalrymple",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780008466831-M.jpg",
+      "url": "https://www.goodreads.com/book/show/222717408",
+      "read_at": "2026-09-10",
+      "added_at": "2026-05-25"
+    },
+    {
+      "id": "3087",
+      "title": "A Room with a View",
+      "short_title": "A Room with a View",
+      "author": "E.M. Forster",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781420925432-M.jpg",
+      "url": "https://www.goodreads.com/book/show/3087",
+      "read_at": "2026-09-03",
+      "added_at": "2026-07-29"
+    },
+    {
+      "id": "95784",
+      "title": "The Rape of Nanking: The Forgotten Holocaust of World War II",
+      "short_title": "The Rape of Nanking",
+      "author": "Iris Shun-Ru Chang",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780140277449-M.jpg",
+      "url": "https://www.goodreads.com/book/show/95784",
+      "read_at": "2026-08-10",
+      "added_at": "2026-08-08"
+    },
+    {
+      "id": "54120408",
+      "title": "Klara and the Sun",
+      "short_title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780593318171-M.jpg",
+      "url": "https://www.goodreads.com/book/show/54120408",
+      "read_at": "2026-08-08",
+      "added_at": "2026-08-04"
+    },
+    {
+      "id": "35100",
+      "title": "Battle Cry of Freedom: The Civil War Era",
+      "short_title": "Battle Cry of Freedom",
+      "author": "James M. McPherson",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780195168952-M.jpg",
+      "url": "https://www.goodreads.com/book/show/35100",
+      "read_at": "2026-08-04",
+      "added_at": "2026-02-04"
+    },
+    {
+      "id": "6379901",
+      "title": "A Gentle Creature",
+      "short_title": "A Gentle Creature",
+      "author": "Fyodor Dostoevsky",
+      "cover": "",
+      "url": "https://www.goodreads.com/book/show/6379901",
+      "read_at": null,
+      "added_at": "2026-07-12"
+    },
+    {
+      "id": "394535",
+      "title": "Blood Meridian, or, the Evening Redness in the West",
+      "short_title": "Blood Meridian, or, the Evening Redness in the West",
+      "author": "Cormac McCarthy",
+      "cover": "",
+      "url": "https://www.goodreads.com/book/show/394535",
+      "read_at": null,
+      "added_at": "2026-07-10"
+    },
+    {
+      "id": "50202953",
+      "title": "Piranesi",
+      "short_title": "Piranesi",
+      "author": "Susanna Clarke",
+      "cover": "",
+      "url": "https://www.goodreads.com/book/show/50202953",
+      "read_at": "2026-07-07",
+      "added_at": "2026-07-04"
+    },
+    {
+      "id": "1297872",
+      "title": "The Odyssey of Homer",
+      "short_title": "The Odyssey of Homer",
+      "author": "Homer",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780061244186-M.jpg",
+      "url": "https://www.goodreads.com/book/show/1297872",
+      "read_at": "2026-07-04",
+      "added_at": "2026-01-21"
+    }
+  ]
 }

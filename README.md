@@ -26,7 +26,13 @@ Each project is a file in `_projects/` with `title`, `status` ("In progress" or 
 
 ## Reading
 
-Books come from the public Goodreads shelves (currently-reading and read) via `scripts/fetch_goodreads.py`, which the "Sync Goodreads" action runs every Monday and commits to `_data/goodreads.json`. It needs the `key=` value from your Goodreads shelf RSS link saved as the repository secret `GOODREADS_KEY`. Run it any time from the Actions tab. To link a book to a post about it, add `book_id: <Goodreads book id>` to the post's front matter.
+Books come from a Goodreads library export (My Books → Import and export → Export Library). To refresh, run:
+
+```sh
+python scripts/import_goodreads_csv.py ~/Downloads/goodreads_library_export.csv
+```
+
+That rewrites `_data/goodreads.json` with your currently-reading shelf and last 12 finished books (no ratings or reviews). Covers come from Open Library by ISBN. To link a book to a post about it, add `book_id: <Goodreads book id>` to the post's front matter.
 
 Articles and papers are hand-kept in `_data/articles.yml`.
 
