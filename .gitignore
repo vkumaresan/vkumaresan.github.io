@@ -1,9 +1,6 @@
-# project
-_site
-.sass-cache
-.vagrant
-
-# general
-.DS_Store
-Thumbs.db
-ehthumbs.db
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+Gemfile.lock
+.sass-cache/

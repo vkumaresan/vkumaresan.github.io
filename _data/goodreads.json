@@ -1,0 +1,149 @@
+{
+  "current": [
+    {
+      "id": "117833",
+      "title": "The Master and Margarita",
+      "short_title": "The Master and Margarita",
+      "author": "Mikhail Bulgakov",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780679760801-M.jpg",
+      "url": "https://www.goodreads.com/book/show/117833",
+      "read_at": null,
+      "finished": null,
+      "added_at": "2025-12-31"
+    }
+  ],
+  "read": [
+    {
+      "id": "203578847",
+      "title": "Wind and Truth (The Stormlight Archive, #5)",
+      "short_title": "Wind and Truth",
+      "author": "Brandon Sanderson",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781250319180-M.jpg",
+      "url": "https://www.goodreads.com/book/show/203578847",
+      "read_at": "2026-12-05",
+      "finished": "Dec 2026",
+      "added_at": "2026-07-08"
+    },
+    {
+      "id": "76401",
+      "title": "Bury My Heart at Wounded Knee: An Indian History of the American West",
+      "short_title": "Bury My Heart at Wounded Knee",
+      "author": "Dee Brown",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780805066692-M.jpg",
+      "url": "https://www.goodreads.com/book/show/76401",
+      "read_at": "2026-10-26",
+      "finished": "Oct 2026",
+      "added_at": "2026-03-06"
+    },
+    {
+      "id": "4406",
+      "title": "East of Eden",
+      "short_title": "East of Eden",
+      "author": "John Steinbeck",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780142000656-M.jpg",
+      "url": "https://www.goodreads.com/book/show/4406",
+      "read_at": "2026-10-05",
+      "finished": "Oct 2026",
+      "added_at": "2025-07-31"
+    },
+    {
+      "id": "222717408",
+      "title": "Shattered Lands: Five Partitions and the Making of Modern Asia",
+      "short_title": "Shattered Lands",
+      "author": "Sam Dalrymple",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780008466831-M.jpg",
+      "url": "https://www.goodreads.com/book/show/222717408",
+      "read_at": "2026-09-10",
+      "finished": "Sep 2026",
+      "added_at": "2026-05-25"
+    },
+    {
+      "id": "3087",
+      "title": "A Room with a View",
+      "short_title": "A Room with a View",
+      "author": "E.M. Forster",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781420925432-M.jpg",
+      "url": "https://www.goodreads.com/book/show/3087",
+      "read_at": "2026-09-03",
+      "finished": "Sep 2026",
+      "added_at": "2026-07-29"
+    },
+    {
+      "id": "49552",
+      "title": "The Stranger",
+      "short_title": "The Stranger",
+      "author": "Albert Camus",
+      "cover": "",
+      "url": "https://www.goodreads.com/book/show/49552",
+      "read_at": "2026-09",
+      "finished": "Sep 2026",
+      "added_at": "2026-06-03"
+    },
+    {
+      "id": "95784",
+      "title": "The Rape of Nanking: The Forgotten Holocaust of World War II",
+      "short_title": "The Rape of Nanking",
+      "author": "Iris Shun-Ru Chang",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780140277449-M.jpg",
+      "url": "https://www.goodreads.com/book/show/95784",
+      "read_at": "2026-08-10",
+      "finished": "Aug 2026",
+      "added_at": "2026-08-08"
+    },
+    {
+      "id": "54120408",
+      "title": "Klara and the Sun",
+      "short_title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780593318171-M.jpg",
+      "url": "https://www.goodreads.com/book/show/54120408",
+      "read_at": "2026-08-08",
+      "finished": "Aug 2026",
+      "added_at": "2026-08-04"
+    },
+    {
+      "id": "35100",
+      "title": "Battle Cry of Freedom: The Civil War Era",
+      "short_title": "Battle Cry of Freedom",
+      "author": "James M. McPherson",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780195168952-M.jpg",
+      "url": "https://www.goodreads.com/book/show/35100",
+      "read_at": "2026-08-04",
+      "finished": "Aug 2026",
+      "added_at": "2026-02-04"
+    },
+    {
+      "id": "50202953",
+      "title": "Piranesi",
+      "short_title": "Piranesi",
+      "author": "Susanna Clarke",
+      "cover": "",
+      "url": "https://www.goodreads.com/book/show/50202953",
+      "read_at": "2026-07-07",
+      "finished": "Jul 2026",
+      "added_at": "2026-07-04"
+    },
+    {
+      "id": "1297872",
+      "title": "The Odyssey of Homer",
+      "short_title": "The Odyssey of Homer",
+      "author": "Homer",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780061244186-M.jpg",
+      "url": "https://www.goodreads.com/book/show/1297872",
+      "read_at": "2026-07-04",
+      "finished": "Jul 2026",
+      "added_at": "2026-01-21"
+    },
+    {
+      "id": "89231",
+      "title": "Augustus",
+      "short_title": "Augustus",
+      "author": "John Williams",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781400076734-M.jpg",
+      "url": "https://www.goodreads.com/book/show/89231",
+      "read_at": "2026-07-03",
+      "finished": "Jul 2026",
+      "added_at": "2025-11-14"
+    }
+  ]
+}

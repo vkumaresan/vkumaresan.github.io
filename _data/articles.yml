@@ -1,0 +1,10 @@
+# Articles, papers and posts for the Reading page, newest first.
+# Put quotes around any title with a colon. Copy the example below, remove the leading "# ", and fill it in.
+# "note" is optional: a one-line take, in your own words.
+#
+# - title: "GRPO++: Tricks for Making RL Actually Work"
+#   source: Deep (Learning) Focus
+#   url: https://example.com
+#   date: 2026-12-01
+#   note: The clearest walkthrough I've found of why GRPO training goes sideways.
+[]

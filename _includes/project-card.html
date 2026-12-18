@@ -1,0 +1,6 @@
+{%- assign p = include.project -%}
+<a class="card" href="{{ p.url | relative_url }}">
+  {%- if p.status == "In progress" %}<span class="badge badge-live">In progress</span>{% endif %}
+  <span class="card-title">{{ p.title }}</span>
+  <span class="card-body">{{ p.summary }}</span>
+</a>

@@ -1,0 +1,19 @@
+# Header prints, one picked at random on each page load.
+# Public-domain scans only. "position" is where to anchor the crop (CSS object-position).
+- file: hokusai-katakura-tea-plantation.jpg
+  artist: Katsushika Hokusai
+  title: Fuji from the Tea Plantation of Katakura in Suruga
+  from: Thirty-six Views of Mount Fuji
+  date: c. 1830–32
+  source: The Metropolitan Museum of Art
+  position: 50% 22%
+  alt: Woodblock print of Mount Fuji rising beyond a tea plantation, with workers, horses and thatched sheds in the foreground
+
+- file: yoshida-hotaka-1926.jpg
+  artist: Hiroshi Yoshida
+  title: Mount Hotaka
+  from: Twelve Scenes of the Japan Alps
+  date: "1926"
+  source: Art Institute of Chicago
+  position: 50% 18%
+  alt: Woodblock print of a blue mountain range reflected in a still lake, framed by dark pines and pale birches

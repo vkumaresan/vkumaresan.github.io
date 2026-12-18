@@ -1,0 +1,18 @@
+{%- assign prints = site.data.prints -%}
+{%- if prints.size > 0 -%}
+{%- assign p = prints | first -%}
+<figure class="print-band{% if page.url == '/' %} tall{% endif %}">
+  <div class="print-frame"><img id="print-img" src="{{ '/assets/img/prints/' | append: p.file | relative_url }}" alt="{{ p.alt }}" style="object-position: {{ p.position }}"></div>
+  <figcaption class="print-credit" id="print-credit">{{ p.artist }}, <em>{{ p.title }}</em>, from {{ p.from }}, {{ p.date }}. {{ p.source }}.</figcaption>
+</figure>
+<script>
+{
+  const P = [{% for x in prints %}{"src": {{ '/assets/img/prints/' | append: x.file | relative_url | jsonify }}, "pos": {{ x.position | jsonify }}, "alt": {{ x.alt | jsonify }}, "artist": {{ x.artist | jsonify }}, "title": {{ x.title | jsonify }}, "from": {{ x.from | jsonify }}, "date": {{ x.date | jsonify }}, "source": {{ x.source | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}];
+  const p = P[Math.floor(Math.random() * P.length)];
+  const img = document.getElementById("print-img"), cap = document.getElementById("print-credit");
+  img.src = p.src; img.alt = p.alt; img.style.objectPosition = p.pos;
+  const em = document.createElement("em"); em.textContent = p.title;
+  cap.replaceChildren(p.artist + ", ", em, ", from " + p.from + ", " + p.date + ". " + p.source + ".");
+}
+</script>
+{%- endif -%}

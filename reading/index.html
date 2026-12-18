@@ -1,0 +1,46 @@
+---
+layout: default
+title: Reading
+---
+<section class="intro intro-page">
+  <h1>Reading</h1>
+  <p class="lede">What I'm reading now and what I've finished recently: books, papers, and posts.</p>
+</section>
+
+{%- assign gr = site.data.goodreads -%}
+
+{%- if gr.current.size > 0 %}
+<section class="section">
+  <div class="section-head"><h2>Currently reading</h2></div>
+  <div class="books">
+    {%- for b in gr.current %}{% include book.html book=b %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if site.data.articles.size > 0 %}
+<section class="section">
+  <div class="section-head"><h2>Articles and papers</h2></div>
+  <div class="panel">
+    {%- for a in site.data.articles %}
+    <a class="post-row" href="{{ a.url }}">
+      <span class="post-date">{{ a.date | date: "%b %-d, %Y" }}</span>
+      <span class="post-title">{{ a.title }}{% if a.note %}<span class="row-note">{{ a.note }}</span>{% endif %}</span>
+      <span class="meta">{{ a.source }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if gr.read.size > 0 %}
+<section class="section">
+  <div class="section-head">
+    <h2>Recently read</h2>
+    <a href="https://www.goodreads.com/review/list/7244920?shelf=read">All on Goodreads →</a>
+  </div>
+  <div class="books">
+    {%- for b in gr.read %}{% include book.html book=b %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
