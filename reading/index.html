@@ -4,23 +4,36 @@ title: Reading
 ---
 <section class="intro intro-page">
   <h1>Reading</h1>
-  <p class="lede">What I'm reading now and what I've finished recently: books, papers, and posts.</p>
+  <p class="lede">What I'm reading now and what I've finished recently.</p>
+  <p class="jump"><a href="#books">Books</a> · <a href="#papers">Papers and posts</a></p>
 </section>
 
 {%- assign gr = site.data.goodreads -%}
 
-{%- if gr.current.size > 0 %}
-<section class="section">
-  <div class="section-head"><h2>Currently reading</h2></div>
+<section class="section" id="books">
+  <div class="section-head">
+    <h2>Books</h2>
+    <a href="https://www.goodreads.com/review/list/7244920?shelf=read">All on Goodreads →</a>
+  </div>
+
+  {%- if gr.current.size > 0 %}
+  <h3 class="subhead">Reading now</h3>
   <div class="books">
     {%- for b in gr.current %}{% include book.html book=b %}{% endfor %}
   </div>
-</section>
-{%- endif %}
+  {%- endif %}
 
-{%- if site.data.articles.size > 0 %}
-<section class="section">
-  <div class="section-head"><h2>Articles and papers</h2></div>
+  {%- if gr.read.size > 0 %}
+  <h3 class="subhead">Recently finished</h3>
+  <div class="books">
+    {%- for b in gr.read %}{% include book.html book=b %}{% endfor %}
+  </div>
+  {%- endif %}
+</section>
+
+<section class="section" id="papers">
+  <div class="section-head"><h2>Papers and posts</h2></div>
+  {%- if site.data.articles.size > 0 %}
   <div class="panel">
     {%- for a in site.data.articles %}
     <a class="post-row" href="{{ a.url }}">
@@ -30,17 +43,7 @@ title: Reading
     </a>
     {%- endfor %}
   </div>
+  {%- else %}
+  <p class="meta">Nothing logged here yet.</p>
+  {%- endif %}
 </section>
-{%- endif %}
-
-{%- if gr.read.size > 0 %}
-<section class="section">
-  <div class="section-head">
-    <h2>Recently read</h2>
-    <a href="https://www.goodreads.com/review/list/7244920?shelf=read">All on Goodreads →</a>
-  </div>
-  <div class="books">
-    {%- for b in gr.read %}{% include book.html book=b %}{% endfor %}
-  </div>
-</section>
-{%- endif %}
