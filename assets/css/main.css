@@ -86,6 +86,11 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 .post-title { flex: 1 1 320px; font-size: 20px; line-height: 1.4; }
 .row-note { display: block; font-size: 16px; color: var(--body); margin-top: 2px; }
 
+/* Reading page */
+.jump { margin: 0; font-size: 16px; color: var(--muted); }
+.jump a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }
+.subhead { margin: 8px 0 -4px; font-size: 17px; font-weight: 400; font-style: italic; color: var(--muted); }
+
 /* Books */
 .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
 .book { display: flex; gap: 16px; align-items: flex-start; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
