@@ -14,11 +14,11 @@ from pathlib import Path
 
 RECENT_READ = 12
 
-# Books finished without an exact date on Goodreads: Book Id -> year.
-YEAR_READ = {
-    "6379901": "2026",  # A Gentle Creature
-    "394535": "2026",   # Blood Meridian
-    "49552": "2026",    # The Stranger
+# Books finished without a date on Goodreads: Book Id -> "YYYY-MM".
+MONTH_READ = {
+    "6379901": "2026-07",  # A Gentle Creature
+    "394535": "2026-07",   # Blood Meridian
+    "49552": "2026-09",    # The Stranger
 }
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 OUT = Path(__file__).resolve().parent.parent / "_data" / "goodreads.json"
@@ -38,16 +38,16 @@ def short_title(title):
     return title.split(": ")[0]
 
 
-def finished(row, read_at):
-    if read_at:
-        year, month, _ = read_at.split("-")
-        return f"{MONTHS[int(month) - 1]} {year}"
-    return YEAR_READ.get(row["Book Id"])
+def finished(read_at):
+    if not read_at:
+        return None
+    year, month = read_at.split("-")[:2]
+    return f"{MONTHS[int(month) - 1]} {year}"
 
 
 def book(row):
     isbn = clean_isbn(row["ISBN13"]) or clean_isbn(row["ISBN"])
-    read_at = iso(row["Date Read"])
+    read_at = iso(row["Date Read"]) or MONTH_READ.get(row["Book Id"])
     return {
         "id": row["Book Id"],
         "title": row["Title"],
@@ -56,7 +56,7 @@ def book(row):
         "cover": f"https://covers.openlibrary.org/b/isbn/{isbn}-M.jpg" if isbn else "",
         "url": f"https://www.goodreads.com/book/show/{row['Book Id']}",
         "read_at": read_at,
-        "finished": finished(row, read_at),
+        "finished": finished(read_at),
         "added_at": iso(row["Date Added"]),
     }
 
