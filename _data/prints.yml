@@ -1,5 +1,7 @@
 # Header prints, one picked at random on each page load.
 # Public-domain scans only. "position" is where to anchor the crop (CSS object-position).
+# "from" is optional (the series the print belongs to).
+
 - file: hokusai-katakura-tea-plantation.jpg
   artist: Katsushika Hokusai
   title: Fuji from the Tea Plantation of Katakura in Suruga
@@ -9,11 +11,99 @@
   position: 50% 22%
   alt: Woodblock print of Mount Fuji rising beyond a tea plantation, with workers, horses and thatched sheds in the foreground
 
-- file: yoshida-hotaka-1926.jpg
-  artist: Hiroshi Yoshida
-  title: Mount Hotaka
-  from: Twelve Scenes of the Japan Alps
-  date: "1926"
+- file: hokusai-red-fuji.jpg
+  artist: Katsushika Hokusai
+  title: "A Mild Breeze on a Fine Day"
+  from: "Thirty-six Views of Mount Fuji"
+  date: "c. 1830/33"
   source: Art Institute of Chicago
-  position: 50% 18%
-  alt: Woodblock print of a blue mountain range reflected in a still lake, framed by dark pines and pale birches
+  position: 50% 45%
+  alt: Woodblock print of a red Mount Fuji against a blue sky of rippled white clouds
+
+- file: hiroshige-kanbara-evening-snow.jpg
+  artist: Utagawa Hiroshige
+  title: "Kanbara: Evening Snow"
+  from: "Fifty-three Stations of the Tokaido"
+  date: "c. 1833/34"
+  source: Art Institute of Chicago
+  position: 50% 55%
+  alt: Woodblock print of a village under deep snow at night, with travelers bent against the falling snow
+
+- file: hokusai-umezawa-marsh.jpg
+  artist: Katsushika Hokusai
+  title: "Umezawa Marsh in Sagami Province"
+  from: "Thirty-six Views of Mount Fuji"
+  date: "c. 1830/33"
+  source: Art Institute of Chicago
+  position: 50% 35%
+  alt: Woodblock print of cranes in a marsh below a green hill and the white cone of Mount Fuji
+
+- file: kiyochika-haneda-moonlight.jpg
+  artist: Kobayashi Kiyochika
+  title: "Moonlight through the Clouds off the Haneda Coast"
+  date: "designed before 1915, published 1929"
+  source: Art Institute of Chicago
+  position: 50% 55%
+  alt: Woodblock print of a sailing boat and a small rowing boat on dark water under moonlit clouds
+
+- file: hiroshige-hara-fuji-morning.jpg
+  artist: Utagawa Hiroshige
+  title: "Hara: Mount Fuji in the Morning"
+  from: "Fifty-three Stations of the Tokaido"
+  date: "c. 1833/34"
+  source: Art Institute of Chicago
+  position: 50% 30%
+  alt: Woodblock print of Mount Fuji rising above rice fields, with travelers walking along a path
+
+- file: hiroshige-benzaiten-shrine-snow.jpg
+  artist: Utagawa Hiroshige
+  title: "Snow at Benzaiten Shrine in Inokashira Pond"
+  from: "Snow, Moon, and Flowers at Famous Places"
+  date: "c. 1844/45"
+  source: Art Institute of Chicago
+  position: 50% 55%
+  alt: Woodblock print of a shrine on a pond island under snow, reached by a snowy bridge
+
+- file: hokusai-shower-below-the-summit.jpg
+  artist: Katsushika Hokusai
+  title: "Shower Below the Summit"
+  from: "Thirty-six Views of Mount Fuji"
+  date: "c. 1830/33"
+  source: Art Institute of Chicago
+  position: 50% 30%
+  alt: Woodblock print of Mount Fuji in dark red, lit at the summit, with lightning forking across its lower slopes
+
+- file: koitsu-futarasan-shrine.jpg
+  artist: Tsuchiya Koitsu
+  title: "Futarasan Shrine at Nikko"
+  date: "c. 1930s"
+  source: Art Institute of Chicago
+  position: 50% 55%
+  alt: Woodblock print of a shrine gate in heavy rain, with puddles reflecting the buildings behind it
+
+- file: hiroshige-tama-river-autumn-moon.jpg
+  artist: Utagawa Hiroshige
+  title: "Autumn Moon over Tama River"
+  from: "Eight Views in the Environs of Edo"
+  date: "c. 1837/38"
+  source: Art Institute of Chicago
+  position: 50% 50%
+  alt: Woodblock print of a full moon over a willow and a broad river, with boatmen in the shallows
+
+- file: hokusai-snowy-morning-koishikawa.jpg
+  artist: Katsushika Hokusai
+  title: "Snowy Morning from Koishikawa"
+  from: "Thirty-six Views of Mount Fuji"
+  date: "c. 1830/33"
+  source: Art Institute of Chicago
+  position: 50% 60%
+  alt: Woodblock print of a snowy morning, with people on a teahouse balcony looking out at a distant white Fuji
+
+- file: hiroshige-ryogoku-bridge-twilight.jpg
+  artist: Utagawa Hiroshige
+  title: "Twilight Moon at the Ryogoku Bridge"
+  from: "Famous Views of the Eastern Capital"
+  date: "c. 1831"
+  source: Art Institute of Chicago
+  position: 50% 60%
+  alt: Woodblock print of a river at dusk seen between the wooden piers of a large bridge
