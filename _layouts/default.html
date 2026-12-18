@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {% seo title=false %}
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   {% feed_meta %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +19,8 @@
 <body>
   <div class="wrap">
     <header class="site-header">
-      <a class="site-name" href="{{ '/' | relative_url }}"><img class="site-mark" src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="40" height="40"><span>{{ site.title }}</span></a>
+      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <a class="site-mark-link" href="{{ '/' | relative_url }}" aria-label="Home"><img class="site-mark" src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="64" height="64"></a>
       <nav class="site-nav" aria-label="Main">
         <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Projects</a>
         <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' or page.collection == 'posts' %} aria-current="page"{% endif %}>Writing</a>
