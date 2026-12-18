@@ -5,7 +5,7 @@
   <div class="book-text">
     <a class="book-title" href="{{ b.url }}">{{ b.short_title }}</a>
     <span class="book-author">{{ b.author }}</span>
-    {%- if b.read_at %}<span class="meta">Finished {{ b.read_at | date: "%b %Y" }}</span>{% endif %}
+    {%- if b.finished %}<span class="meta">Finished {{ b.finished }}</span>{% endif %}
     {%- if note %}<a class="book-note" href="{{ note.url | relative_url }}">My notes →</a>{% endif %}
   </div>
 </div>

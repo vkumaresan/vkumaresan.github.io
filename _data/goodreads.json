@@ -8,6 +8,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780679760801-M.jpg",
       "url": "https://www.goodreads.com/book/show/117833",
       "read_at": null,
+      "finished": null,
       "added_at": "2025-12-31"
     }
   ],
@@ -20,6 +21,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9781250319180-M.jpg",
       "url": "https://www.goodreads.com/book/show/203578847",
       "read_at": "2026-12-05",
+      "finished": "Dec 2026",
       "added_at": "2026-07-08"
     },
     {
@@ -30,6 +32,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780805066692-M.jpg",
       "url": "https://www.goodreads.com/book/show/76401",
       "read_at": "2026-10-26",
+      "finished": "Oct 2026",
       "added_at": "2026-03-06"
     },
     {
@@ -40,6 +43,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780142000656-M.jpg",
       "url": "https://www.goodreads.com/book/show/4406",
       "read_at": "2026-10-05",
+      "finished": "Oct 2026",
       "added_at": "2025-07-31"
     },
     {
@@ -50,6 +54,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780008466831-M.jpg",
       "url": "https://www.goodreads.com/book/show/222717408",
       "read_at": "2026-09-10",
+      "finished": "Sep 2026",
       "added_at": "2026-05-25"
     },
     {
@@ -60,6 +65,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9781420925432-M.jpg",
       "url": "https://www.goodreads.com/book/show/3087",
       "read_at": "2026-09-03",
+      "finished": "Sep 2026",
       "added_at": "2026-07-29"
     },
     {
@@ -70,6 +76,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780140277449-M.jpg",
       "url": "https://www.goodreads.com/book/show/95784",
       "read_at": "2026-08-10",
+      "finished": "Aug 2026",
       "added_at": "2026-08-08"
     },
     {
@@ -80,6 +87,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780593318171-M.jpg",
       "url": "https://www.goodreads.com/book/show/54120408",
       "read_at": "2026-08-08",
+      "finished": "Aug 2026",
       "added_at": "2026-08-04"
     },
     {
@@ -90,6 +98,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780195168952-M.jpg",
       "url": "https://www.goodreads.com/book/show/35100",
       "read_at": "2026-08-04",
+      "finished": "Aug 2026",
       "added_at": "2026-02-04"
     },
     {
@@ -100,6 +109,7 @@
       "cover": "",
       "url": "https://www.goodreads.com/book/show/6379901",
       "read_at": null,
+      "finished": "2026",
       "added_at": "2026-07-12"
     },
     {
@@ -110,6 +120,7 @@
       "cover": "",
       "url": "https://www.goodreads.com/book/show/394535",
       "read_at": null,
+      "finished": "2026",
       "added_at": "2026-07-10"
     },
     {
@@ -120,6 +131,7 @@
       "cover": "",
       "url": "https://www.goodreads.com/book/show/50202953",
       "read_at": "2026-07-07",
+      "finished": "Jul 2026",
       "added_at": "2026-07-04"
     },
     {
@@ -130,6 +142,7 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9780061244186-M.jpg",
       "url": "https://www.goodreads.com/book/show/1297872",
       "read_at": "2026-07-04",
+      "finished": "Jul 2026",
       "added_at": "2026-01-21"
     }
   ]
