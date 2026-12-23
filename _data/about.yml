@@ -1,0 +1,49 @@
+# Content for the About page. Edit freely; the page reads from here.
+
+experience:
+  - role: Vice President, Data & AI (founding team)
+    org: Sonar
+    when: 2024–present
+    note: Lead the AI and data systems behind AI-augmented human coaching for youth wellbeing, from strategy and infrastructure to agentic workflows and evaluation.
+  - role: Data Scientist
+    org: Verily (formerly Google Life Sciences)
+    when: 2020–2024
+    note: Led clinical NLP and informatics work, including LLM-based extraction from clinical notes, clinical decision support with Mayo Clinic, and large clinician labeling studies.
+  - role: Data Scientist
+    org: Aetna, a CVS Health company
+    when: "2020"
+    note: Modeled behavioral health opportunity areas from claims and pharmacy data to shape a pilot strategy.
+  - role: Health Informatics Intern
+    org: Verily
+    when: "2019"
+    note: Built a clinical notes NLP pipeline for disease phenotyping and concept extraction.
+  - role: Data Scientist
+    org: IBM Watson Health
+    when: 2016–2018
+    note: Built readmission and hospitalization risk models from claims and EHR data.
+
+education:
+  - degree: Master in Interdisciplinary Data Science
+    school: Duke University
+    when: 2018–2020
+  - degree: B.S. in Economics and Psychology, minor in Biology
+    school: University of Miami
+    when: 2012–2016
+
+publications:
+  - title: "Use of Large Language Models to Determine the Surveillance Colonoscopy Interval: A Bi-institutional Validation Study"
+    venue: American Journal of Gastroenterology
+    year: "2025"
+    url: https://scholarship.miami.edu/esploro/outputs/journalArticle/Use-of-Large-Language-Models-to/991032903509502976
+  - title: "Use of Large Language Models to Identify Surveillance Colonoscopy Intervals: A Feasibility Study"
+    venue: Gastroenterology
+    year: "2024"
+    url: https://scholarship.miami.edu/esploro/outputs/journalArticle/Use-of-Large-Language-Models-to/991032407590602976
+  - title: Fitting and validation of an agent-based model for COVID-19 case forecasting in workplaces and universities
+    venue: PLOS ONE
+    year: "2023"
+    url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0283517
+  - title: A holistic approach for suppression of COVID-19 spread in workplaces and universities
+    venue: PLOS ONE
+    year: "2021"
+    url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254798
