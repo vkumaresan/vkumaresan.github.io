@@ -1,0 +1,63 @@
+---
+layout: default
+title: About
+---
+{%- assign a = site.data.about -%}
+<section class="intro intro-page">
+  <h1>About</h1>
+</section>
+
+<section class="section about-bio prose">
+  <p>Currently I lead Data &amp; AI on the founding team at <a href="https://sonarmentalhealth.com">Sonar</a>, where AI helps human coaches support young people's wellbeing. I've built the AI and data systems behind it from the ground up, and we now support thousands of students across multiple school and clinical settings. My focus is evaluation, safety and personalization for AI that works alongside coaches to empower and augment their support skills.</p>
+  <p>Before Sonar, I spent four years at Verily (formerly Google Life Sciences) on clinical NLP and informatics, including large-scale clinician labeling studies, and earlier built risk models at IBM Watson Health. Along the way I've published research on using large language models for clinical decisions and on forecasting COVID-19 spread in workplaces and universities.</p>
+  <p>This site is where I write about what I'm building and reading.</p>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Experience</h2></div>
+  <div class="panel">
+    {%- for x in a.experience %}
+    <div class="post-row">
+      <span class="post-date">{{ x.when }}</span>
+      <span class="post-title">{{ x.role }}, {{ x.org }}<span class="row-note">{{ x.note }}</span></span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Publications</h2>
+    <a href="{{ site.links.scholar }}">Google Scholar →</a>
+  </div>
+  <div class="panel">
+    {%- for p in a.publications %}
+    <a class="post-row" href="{{ p.url }}">
+      <span class="post-date">{{ p.year }}</span>
+      <span class="post-title">{{ p.title }}</span>
+      <span class="meta">{{ p.venue }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Education</h2></div>
+  <div class="panel">
+    {%- for e in a.education %}
+    <div class="post-row">
+      <span class="post-title">{{ e.degree }}<span class="row-note">{{ e.school }}</span></span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Elsewhere</h2></div>
+  <p class="elsewhere">
+    <a href="{{ site.links.github }}">GitHub</a> ·
+    <a href="{{ site.links.linkedin }}">LinkedIn</a> ·
+    <a href="{{ site.links.scholar }}">Google Scholar</a> ·
+    <a href="mailto:{{ site.links.email }}">{{ site.links.email }}</a>
+  </p>
+</section>
