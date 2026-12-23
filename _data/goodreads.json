@@ -1,18 +1,40 @@
 {
   "current": [
     {
+      "id": "8527763",
+      "title": "Hard Rain Falling",
+      "short_title": "Hard Rain Falling",
+      "author": "Don Carpenter",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781590173244-M.jpg",
+      "url": "https://www.goodreads.com/book/show/8527763",
+      "read_at": null,
+      "finished": null,
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "319472",
+      "title": "The Third Reich in Power (The History of the Third Reich, #2)",
+      "short_title": "The Third Reich in Power",
+      "author": "Richard J. Evans",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780143037903-M.jpg",
+      "url": "https://www.goodreads.com/book/show/319472",
+      "read_at": null,
+      "finished": null,
+      "added_at": "2026-12-23"
+    }
+  ],
+  "read": [
+    {
       "id": "117833",
       "title": "The Master and Margarita",
       "short_title": "The Master and Margarita",
       "author": "Mikhail Bulgakov",
       "cover": "https://covers.openlibrary.org/b/isbn/9780679760801-M.jpg",
       "url": "https://www.goodreads.com/book/show/117833",
-      "read_at": null,
-      "finished": null,
+      "read_at": "2026-12-22",
+      "finished": "Dec 2026",
       "added_at": "2025-12-31"
-    }
-  ],
-  "read": [
+    },
     {
       "id": "203578847",
       "title": "Wind and Truth (The Stormlight Archive, #5)",
@@ -133,17 +155,6 @@
       "read_at": "2026-07-04",
       "finished": "Jul 2026",
       "added_at": "2026-01-21"
-    },
-    {
-      "id": "89231",
-      "title": "Augustus",
-      "short_title": "Augustus",
-      "author": "John Williams",
-      "cover": "https://covers.openlibrary.org/b/isbn/9781400076734-M.jpg",
-      "url": "https://www.goodreads.com/book/show/89231",
-      "read_at": "2026-07-03",
-      "finished": "Jul 2026",
-      "added_at": "2025-11-14"
     }
   ]
 }
