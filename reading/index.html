@@ -39,7 +39,7 @@ title: Reading
     <a class="post-row" href="{{ a.url }}">
       <span class="post-date">{{ a.date | date: "%b %-d, %Y" }}</span>
       <span class="post-title">{{ a.title }}{% if a.note %}<span class="row-note">{{ a.note }}</span>{% endif %}</span>
-      <span class="meta">{{ a.source }}</span>
+      <span class="meta">{{ a.source }}{% if a.source != "" and a.year %}, {% endif %}{{ a.year }}</span>
     </a>
     {%- endfor %}
   </div>

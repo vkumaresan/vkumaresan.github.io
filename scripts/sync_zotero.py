@@ -54,8 +54,11 @@ def entry(d):
     source = next((d[f] for f in SOURCE_FIELDS if d.get(f)), "")
     if not source and url:
         source = urllib.parse.urlparse(url).netloc.removeprefix("www.")
+    year = re.search(r"\b(1[89]\d\d|20\d\d)\b", d.get("date") or "")
     out = {"title": d.get("title", "").strip(), "url": url, "source": source,
            "date": (d.get("dateAdded") or "")[:10]}
+    if year:
+        out["year"] = year.group(1)
     note = take(d.get("extra"))
     if note:
         out["note"] = note
