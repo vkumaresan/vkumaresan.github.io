@@ -3,54 +3,63 @@
     "title": "We are entering the software singularity",
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "source": "Boris Cherny’s Blog",
-    "date": "2026-12-23"
+    "date": "2026-12-23",
+    "year": "2026"
   },
   {
     "title": "Personalized action policies improve the mental-health safety of frontier AI chatbots",
     "url": "https://www.psyarxiv.org/preprint/whg45/v1",
     "source": "PsyArXiv",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "year": "2026"
   },
   {
     "title": "Introducing JevEval: Jev-as-a-Judge for LLM Evaluation | DeepEval - The LLM Evaluation Framework",
     "url": "https://deepeval.com/blog/introducing-jev-as-a-judge",
     "source": "deepeval.com",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "year": "2026"
   },
   {
     "title": "Evaluating Agents on Highly Subjective Tasks",
     "url": "https://substack.com/home/post/p-220707449",
     "source": "substack.com",
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "year": "2026"
   },
   {
     "title": "Sid⚡️ on X: \"The Only Thing That Survives\" / X",
     "url": "https://x.com/sidrmsh/status/2029339145114374256",
     "source": "X (formerly Twitter)",
-    "date": "2026-04-29"
+    "date": "2026-04-29",
+    "year": "2026"
   },
   {
     "title": "Should digital health trials be placebo controlled?",
     "url": "https://jmepb.bmj.com/content/1/1/e000027",
     "source": "JME Practical Bioethics",
-    "date": "2025-12-18"
+    "date": "2025-12-18",
+    "year": "2025"
   },
   {
     "title": "MIRROR: Cognitive Inner Monologue Between Conversational Turns for Persistent Reflection and Reasoning in Conversational LLMs",
     "url": "http://arxiv.org/abs/2506.00430",
     "source": "arXiv",
-    "date": "2025-10-04"
+    "date": "2025-10-04",
+    "year": "2025"
   },
   {
     "title": "RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
     "url": "http://arxiv.org/abs/2309.00267",
     "source": "arXiv",
-    "date": "2025-01-26"
+    "date": "2025-01-26",
+    "year": "2024"
   },
   {
     "title": "Don't Blame the Annotator: Bias Already Starts in the Annotation Instructions",
     "url": "https://aclanthology.org/2023.eacl-main.130",
     "source": "Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics",
-    "date": "2024-01-08"
+    "date": "2024-01-08",
+    "year": "2023"
   }
 ]
