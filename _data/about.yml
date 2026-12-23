@@ -1,8 +1,8 @@
 # Content for the About page. Edit freely; the page reads from here.
 
 experience:
-  - role: Vice President, Data & AI (founding team)
-    org: Sonar
+  - role: Vice President, Data & AI
+    org: Sonar (Founding Team)
     when: 2024–present
     note: Lead the AI and data systems behind AI-augmented human coaching for youth wellbeing, from strategy and infrastructure to agentic workflows and evaluation.
   - role: Data Scientist
@@ -13,10 +13,6 @@ experience:
     org: Aetna, a CVS Health company
     when: "2020"
     note: Modeled behavioral health opportunity areas from claims and pharmacy data to shape a pilot strategy.
-  - role: Health Informatics Intern
-    org: Verily
-    when: "2019"
-    note: Built a clinical notes NLP pipeline for disease phenotyping and concept extraction.
   - role: Data Scientist
     org: IBM Watson Health
     when: 2016–2018
