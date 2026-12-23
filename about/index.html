@@ -8,9 +8,8 @@ title: About
 </section>
 
 <section class="section about-bio prose">
-  <p>I'm interested in the human side of AI safety: how models earn trust, when they should defer, and how we know they're actually helping.</p>
-  <p>Currently I lead Data &amp; AI on the founding team at Sonar, where AI helps human coaches support young people's wellbeing. I've built the AI and data systems behind it from the ground up, and they've grown with the platform from fewer than 100 young people to more than 20,000 across 15+ schools and a children's hospital. The work sits exactly where I want to be: AI that drafts, flags and suggests, people who decide, and measurement that tells us whether it's working.</p>
-  <p>Before Sonar, I spent four years at Verily (formerly Google Life Sciences) on clinical NLP and informatics, from LLM-based extraction of clinical notes to large clinician labeling studies, and earlier built risk models at IBM Watson Health. Along the way I've published research on using large language models for clinical decisions.</p>
+  <p>Currently I lead Data &amp; AI on the founding team at Sonar, where AI helps human coaches support young people's wellbeing. I've built the AI and data systems behind it from the ground up, and we now support thousands of students across multiple school and clinical settings.</p>
+  <p>Before Sonar, I spent four years at Verily (formerly Google Life Sciences) on clinical NLP and informatics, including large-scale clinician labeling studies, and earlier built risk models at IBM Watson Health. Along the way I've published research on using large language models for clinical decisions and on forecasting COVID-19 spread in workplaces and universities.</p>
   <p>This site is where I write about what I'm building and reading.</p>
 </section>
 
@@ -47,7 +46,6 @@ title: About
   <div class="panel">
     {%- for e in a.education %}
     <div class="post-row">
-      <span class="post-date">{{ e.when }}</span>
       <span class="post-title">{{ e.degree }}<span class="row-note">{{ e.school }}</span></span>
     </div>
     {%- endfor %}
