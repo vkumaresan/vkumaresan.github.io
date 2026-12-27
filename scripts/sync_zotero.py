@@ -9,6 +9,10 @@ Optional:
   ZOTERO_TAG      tag that marks items for the site (default "site")
 
 A one-line take can go in an item's Extra field as a line starting with "take:".
+
+Items added by hand (for example from a chat) live in _data/articles_manual.json, in the same
+shape as articles.json. They are merged in on every sync, so a sync never drops them. If the
+same URL is in both, the Zotero copy wins.
 """
 import json
 import os
@@ -19,7 +23,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "_data" / "articles.json"
+DATA = Path(__file__).resolve().parent.parent / "_data"
+OUT = DATA / "articles.json"
+MANUAL = DATA / "articles_manual.json"
 SKIP_TYPES = {"attachment", "note", "annotation"}
 SOURCE_FIELDS = ("publicationTitle", "websiteTitle", "blogTitle", "proceedingsTitle",
                  "repository", "forumTitle", "bookTitle", "publisher", "institution")
@@ -65,6 +71,21 @@ def entry(d):
     return out
 
 
+def _key(url):
+    return (url or "").split("#")[0].rstrip("/").lower()
+
+
+def merge(zotero, manual):
+    """Zotero items plus hand-added ones whose URL isn't already there, newest first."""
+    seen = {_key(a["url"]) for a in zotero if a.get("url")}
+    extra = [a for a in manual if a.get("title") and _key(a.get("url")) not in seen]
+    return sorted(zotero + extra, key=lambda a: a.get("date") or "", reverse=True)
+
+
+def load_manual():
+    return json.loads(MANUAL.read_text(encoding="utf-8")) if MANUAL.exists() else []
+
+
 def main():
     key, user = os.environ.get("ZOTERO_API_KEY", "").strip(), os.environ.get("ZOTERO_USER_ID", "").strip()
     tag = os.environ.get("ZOTERO_TAG", "").strip() or "site"
@@ -72,7 +93,7 @@ def main():
         print("ZOTERO_API_KEY or ZOTERO_USER_ID is not set; leaving the list as is.")
         return
     items = [i["data"] for i in fetch_all(user, key, tag) if i["data"].get("itemType") not in SKIP_TYPES]
-    articles = [entry(d) for d in items if d.get("title")]
+    articles = merge([entry(d) for d in items if d.get("title")], load_manual())
     OUT.write_text(json.dumps(articles, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(articles)} items tagged '{tag}'")
 
