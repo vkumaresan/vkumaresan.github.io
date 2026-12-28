@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap{% if page.wide %} wrap-wide{% endif %}">
     <header class="site-header">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <a class="site-mark-link" href="{{ '/' | relative_url }}" aria-label="Home"><img class="site-mark" src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="64" height="64"></a>

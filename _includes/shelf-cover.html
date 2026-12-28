@@ -1,0 +1,8 @@
+{%- assign b = include.book -%}
+{%- assign tones = "#1C3A62,#A33A26,#B98A3E,#5E7350,#6B3E4E,#2F3A4A,#3E6A7A,#8A5A3B" | split: "," -%}
+{%- assign t = include.i | modulo: tones.size -%}
+{%- if b.cover and b.cover != "" -%}
+<img class="l-cov {{ include.cls }}" src="{{ b.cover }}" alt="" loading="lazy">
+{%- else -%}
+<span class="l-cov cover-type {{ include.cls }}" style="background:{{ tones[t] }}" aria-hidden="true"><span>{{ b.short_title }}</span><small>{{ b.author }}</small></span>
+{%- endif -%}
