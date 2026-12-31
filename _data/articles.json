@@ -1,5 +1,11 @@
 [
   {
+    "title": "Pretraining data can play a large role in misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "source": "Anthropic Alignment Blog",
+    "date": "2026-12-31"
+  },
+  {
     "title": "\"I Felt Very Seen, But Still Very Alone\": Longitudinal Trajectories of General-Purpose LLM Use for Socioemotional Support",
     "url": "http://arxiv.org/abs/2609.12314",
     "source": "arXiv",
